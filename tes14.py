@@ -12,6 +12,6 @@ def index2():
 @app.route("/tampilannama")
 def index3():
    nama= request.args.get("nama_mhs", "Flask 2")
-   return render_template("index3.html", nama1=nama)
+   return render_template("index3.html", nama1=nama)   
 if __name__ == '__main__':
    app.run(debug = True)
