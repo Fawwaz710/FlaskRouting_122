@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Mahasiswa</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Hello 👋</h1>
+            <h2>Namaku {{ nama }}</h2>
+
+            <div class="info">
+                <p><strong>Umur:</strong> {{ umur }} tahun</p>
+                <p><strong>Status:</strong> {{ jurusan }}</p>
+            </div>
+
+            <!-- FORM POST -->
+            <form method="POST" action="/">
+                <label>Nama</label>
+                <input type="text" name="nama" required>
+
+                <label>Umur</label>
+                <input type="number" name="umur" required>
+
+                <label>Jurusan / Status</label>
+                <input type="text" name="jurusan" required>
+
+                <button type="submit">Update Profil</button>
+            </form>
+
+            <div class="badge">Flask Project</div>
+        </div>
+    </div>
+
+</body>
+</html>
+
